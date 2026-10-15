@@ -1,7 +1,7 @@
 
 Welcome to the tech-for-city wiki!
-# Ideació de Projectes de Sostenibilitat: Propostes de Repte
-## REPTE 1: Problema de soroll a L'Hospitalet
+# 🌏Ideació de Projectes de Sostenibilitat: Propostes de Repte
+## 🚨REPTE 1: Problema de soroll a L'Hospitalet
 | Camp  | Detalls del Repte 1 |
 | ------------- | ------------- |
 | Tipus  | Mixt  |
@@ -9,7 +9,7 @@ Welcome to the tech-for-city wiki!
 | Descripció del problema  | (Explicació clara de la situació actual i què està passant)  |
 | Afectats / Col·lectius  | (Qui pateix el problema o qui hi està implicat)  |
 | Justificació / Impacte | (Per què cal solucionar-ho i quin benefici tindrà la solució)  |
-## REPTE 2: Explotació pisos turístics a Sitges
+## 🚨REPTE 2: Explotació pisos turístics a Sitges
 | Camp  | Detalls del Repte 2 |
 | ------------- | ------------- |
 | Tipus  | Social  |
@@ -17,7 +17,7 @@ Welcome to the tech-for-city wiki!
 | Descripció del problema  | (Explicació clara de la situació actual i què està passant)  |
 | Afectats / Col·lectius  | (Qui pateix el problema o qui hi està implicat)  |
 | Justificació / Impacte | (Per què cal solucionar-ho i quin benefici tindrà la solució)  |
-## REPTE 3: Millora dels parcs públics a L'Hospitalet
+## 🚨REPTE 3: Millora dels parcs públics a L'Hospitalet
 | Camp  | Detalls del Repte 1 |
 | ------------- | ------------- |
 | Tipus  | Ambiental  |
