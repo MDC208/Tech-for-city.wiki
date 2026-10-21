@@ -22,6 +22,6 @@ Welcome to the tech-for-city wiki!
 | ------------- | ------------- |
 | Tipus  | Ambiental  |
 | Ubicació / Àmbit  | L'Hospitalet  |
-| Descripció del problema  | (Explicació clara de la situació actual i què està passant)  |
+| Descripció del problema  | La situació actual als parcs i espais públics de L'Hospitalet de Llobregat s'ha convertit en un motiu de forta preocupació veïnal a causa d'una combinació de degradació del manteniment, crisis de neteja, manca d'espais verds i problemes de seguretat.  |
 | Afectats / Col·lectius  | (Qui pateix el problema o qui hi està implicat)  |
 | Justificació / Impacte | (Per què cal solucionar-ho i quin benefici tindrà la solució)  |
