@@ -18,7 +18,7 @@ Welcome to the tech-for-city wiki!
 | **Afectats / Col·lectius**  | (Qui pateix el problema o qui hi està implicat)  |
 | **Justificació / Impacte** | (Per què cal solucionar-ho i quin benefici tindrà la solució)  |
 ## 🚨REPTE 3: Millora dels parcs públics a L'Hospitalet
-| **Camp**  | Detalls del Repte 1 |
+| **Camp**  | Detalls del Repte 3 |
 | ------------- | ------------- |
 | **Tipus**  | Ambiental  |
 | **Ubicació / Àmbit**  | L'Hospitalet  |
