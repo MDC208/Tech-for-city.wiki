@@ -35,3 +35,6 @@ Welcome to the tech-for-city wiki!
 | **Afectats / Col·lectius** | Servei de manteniment urbà, ajuntament i ciutadania. |
 | **Justificació / Impacte** | (Per què cal solucionar-ho i quin benefici tindrà la solució)  |
 
+## 📸 Activitat de Brainstorming
+
+[TODO] Falta adjuntar la foto del brainstorming
